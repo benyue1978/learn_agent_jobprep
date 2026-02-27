@@ -7,22 +7,17 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    
     "test": "playwright test",
     "test:all": "playwright test",
-    
     "test:unit": "playwright test --project=unit",
     "test:integration": "playwright test --project=integration",
     "test:e2e-mock": "playwright test --project=e2e-mock",
     "test:e2e-real": "playwright test --project=e2e-real",
-    
     "test:mock": "playwright test --project=unit --project=integration --project=e2e-mock",
     "test:real-backend": "playwright test --project=e2e-real",
-    
     "test:ui": "playwright test --ui",
     "test:debug": "playwright test --debug",
     "test:report": "playwright show-report",
-    
     "test:chat-functionality": "playwright test tests/chat-functionality.spec.ts",
     "test:chat-integration": "playwright test tests/chat-integration.spec.ts",
     "test:chat-e2e": "playwright test tests/chat-e2e.spec.ts",
@@ -36,7 +31,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "lucide-react": "^0.525.0",
-    "next": "15.4.1",
+    "next": "15.4.10",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "tailwind-merge": "^3.3.1",
