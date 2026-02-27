@@ -10,7 +10,7 @@
     "init:backend": "node scripts/init-backend.js",
     "init": "pnpm run init:frontend && pnpm run init:backend",
     "dev": "pnpm --filter frontend dev",
-    "build": "pnpm --filter frontend build && rm -rf .next && cp -r apps/frontend/.next .next",
+    "build": "pnpm --filter frontend build",
     "test": "pnpm --filter frontend test",
     "test:all": "pnpm --filter frontend test:all",
     "test:unit": "pnpm --filter frontend test:unit",
